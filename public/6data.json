@@ -1,0 +1,38 @@
+[
+  {
+    "image_url": "/products/watch_black.png",
+    "title": "Axiom Smart Watch X1",
+    "description": "Premium AMOLED display, heart rate tracking and Bluetooth calling.",
+    "price": 3499
+  },
+  {
+    "image_url": "/products/headphone_white.jpg",
+    "title": "SonicTune Wireless Headphone",
+    "description": "Noise-cancelling wireless headphones with 30 hours battery life.",
+    "price": 2799
+  },
+  {
+    "image_url": "/products/iphone_case.webp",
+    "title": "iPhone Crystal Case",
+    "description": "Shock-absorbing transparent case with anti-yellow coating.",
+    "price": 399
+  },
+  {
+    "image_url": "/products/bluetooth_speaker.jpg",
+    "title": "BoomBox Mini Speaker",
+    "description": "Portable Bluetooth speaker with deep bass and RGB lighting.",
+    "price": 1499
+  },
+  {
+    "image_url": "/products/powerbank.png",
+    "title": "20,000mAh Powerbank",
+    "description": "Fast charging PD powerbank, dual USB output + Type-C.",
+    "price": 1990
+  },
+  {
+    "image_url": "/products/keyboard_mech.webp",
+    "title": "RGB Mechanical Keyboard",
+    "description": "Hot-swappable brown switches with customizable RGB effects.",
+    "price": 4990
+  }
+]
