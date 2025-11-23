@@ -1,9 +1,13 @@
-📦 AKM Store
+# 📦 AKM Store
 
 AKM Store is a modern e-commerce interface built with Next.js, featuring product browsing UI, secure Google authentication, and restricted private sections.
 The UI includes a fully responsive banner carousel, icon-based navigation, and beautifully styled pages using TailwindCSS + DaisyUI.
 
-🚀 Tech Stack Used
+#🌍 Live Demo
+
+🔗 Live URL: https://akm-store.vercel.app/
+
+# 🚀 Tech Stack Used
 
 Next.js 14
 
@@ -21,7 +25,7 @@ Next Auth (Google Provider)
 
 Next/Image Optimization
 
-📝 Short Description
+# 📝 Short Description
 
 AKM Store is a modern eCommerce platform where users can:
 
@@ -37,15 +41,15 @@ Interact with responsive UI elements
 
 This project lays the foundation for a full online marketplace.
 
-⚙️ Setup & Installation
-1️⃣ Clone repository
+# ⚙️ Setup & Installation
+### 1️⃣ Clone repository
 git clone <repo-url>
 cd akm-store
 
-2️⃣ Install packages
+### 2️⃣ Install packages
 npm install
 
-3️⃣ Configure Environment Variables
+### 3️⃣ Configure Environment Variables
 
 Create .env.local file:
 
@@ -56,14 +60,14 @@ NEXTAUTH_URL=http://localhost:3000
 
 (Get Google keys from Google Cloud Console)
 
-4️⃣ Run Dev Server
+### 4️⃣ Run Dev Server
 npm run dev
 
 Then open:
 
 http://localhost:3000
 
-🔐 Authentication
+# 🔐 Authentication
 
 The app uses NextAuth with Google Provider.
 
@@ -75,7 +79,7 @@ Features:
 ✔ Protected pages
 ✔ Server-side session guard
 
-🔒 Private Routing
+# 🔒 Private Routing
 
 Protected pages require authentication.
 
@@ -99,7 +103,7 @@ Private pages include:
 
 /orders (if built)
 
-🛣 Route Summary
+# 🛣 Route Summary
 Route Description
 / Home page with Banner
 /products Product grid
@@ -107,18 +111,8 @@ Route Description
 /dashboard Auth-protected
 /profile Auth-protected
 /api/auth/\* NextAuth routes
-📁 Project Structure
-app/
-├── api/
-│ └── auth/
-│ └── [...nextauth]
-├── dashboard/ (protected)
-├── profile/ (protected)
-├── page.jsx
-├── layout.jsx
-└── components/
 
-📌 Features Included
+# 📌 Features Included
 
 Full responsiveness
 
