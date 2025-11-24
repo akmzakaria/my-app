@@ -1,11 +1,18 @@
+'use client'
 import Link from 'next/link'
-import { FaCircleArrowRight } from 'react-icons/fa6'
+import LoginButton from './loginBtn'
+import LoginBtn from './loginBtn'
+import { useSession } from 'next-auth/react'
+
 // import { useScrollDirection } from './useScrollDirection'
 
 export default function Navbar() {
   //   const direction = useScrollDirection()
 
-  const user = true
+  // const user = false
+
+  // const { data: session } = useSession()
+  const session = true
 
   const links = (
     <>
@@ -17,17 +24,17 @@ export default function Navbar() {
         <Link href={'/addProduct'}>Add Product</Link>
       </li>
 
-      <li>
-        <Link href={'/aboutus'}>About Us</Link>
-      </li>
-
-      {user && (
+      {session && (
         <>
           <li>
             <Link href={'/manageProducts'}>Manage Products</Link>
           </li>
         </>
       )}
+
+      <li>
+        <Link href={'/aboutus'}>About Us</Link>
+      </li>
     </>
   )
 
@@ -68,7 +75,7 @@ export default function Navbar() {
         {/* {user && (
             <img className="w-10 h-10 object-cover mr-2 rounded-full" src={user?.photoURL} />
           )} */}
-        {user ? (
+        {session ? (
           <button className="btn text-[.8rem] md:text-[1rem] btn-sm md:btn-md rounded-lg mr-2 md:mr-3">
             Sign Out
           </button>
@@ -79,6 +86,8 @@ export default function Navbar() {
           >
             Sign In
           </Link>
+
+          // <LoginBtn></LoginBtn>
         )}
       </div>
     </div>
