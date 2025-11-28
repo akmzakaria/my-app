@@ -3,6 +3,8 @@ import './globals.css'
 import Navbar from '@/Components/Navbar'
 import Footer from '@/Components/Footer'
 import AuthProvider from '@/Context/AuthProvider'
+import { use } from 'react'
+import { AuthContext } from '@/Context/AuthContext'
 
 const geistSans = Geist({
   variable: '--font-geist-sans',

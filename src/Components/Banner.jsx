@@ -10,7 +10,7 @@ export default function Banner() {
   return (
     <div className="mx-2 my-10 ">
       <Carousel
-        className="max-w-5xl "
+        className="max-w-5xl"
         autoPlay
         infiniteLoop
         showArrows={false}
@@ -18,13 +18,13 @@ export default function Banner() {
         showStatus={false}
       >
         <div>
-          <Image className="rounded-2xl h-130" src={banner1} alt="banner1" />
+          <Image className="rounded-2xl h-60 md:h-130" src={banner1} alt="banner1" />
         </div>
         <div>
-          <Image className="rounded-2xl h-130" src={banner2} alt="banner2" />
+          <Image className="rounded-2xl h-60 md:h-130" src={banner2} alt="banner2" />
         </div>
         <div>
-          <Image className="rounded-2xl h-130" src={banner3} alt="banner3" />
+          <Image className="rounded-2xl h-60 md:h-130" src={banner3} alt="banner3" />
         </div>
       </Carousel>
     </div>

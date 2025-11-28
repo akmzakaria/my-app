@@ -1,13 +1,21 @@
-import { getServerSession } from 'next-auth/next'
-import { authOptions } from '@/app/api/auth/[...nextauth]/route.js'
+'use client'
+import Loading from '@/Components/Loading'
+import { AuthContext } from '@/Context/AuthContext'
 import { redirect } from 'next/navigation'
+import { use } from 'react'
 
-export default async function DashboardPage() {
-  const session = await getServerSession(authOptions)
+export default function DashboardPage() {
+  // const session = await getServerSession(authOptions)
 
-  if (!session) {
+  const { user, loading } = use(AuthContext)
+
+  if (loading) {
+    return <Loading />
+  }
+
+  if (!user) {
     redirect('/login')
   }
 
-  return <div>Welcome, {session.user.name}</div>
+  return <div>Welcome</div>
 }

@@ -1,15 +1,19 @@
 'use client'
 
 import { AuthContext } from '@/Context/AuthContext'
+import { useRouter } from 'next/navigation'
+
 import { use } from 'react'
 
 export default function Page() {
   const { signinGoogle } = use(AuthContext)
+  const router = useRouter()
 
   const handleSigninGoogle = () => {
     signinGoogle()
       .then((res) => {
         console.log(res.user)
+        router.push('/')
       })
       .catch((err) => {
         console.log(err)
