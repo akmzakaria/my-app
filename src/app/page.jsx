@@ -1,3 +1,4 @@
+'use client'
 import Banner from '@/Components/Banner'
 import PopularProducts from '@/Components/PopularProducts'
 

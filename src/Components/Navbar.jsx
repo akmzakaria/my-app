@@ -2,17 +2,20 @@
 import Link from 'next/link'
 import LoginButton from './loginBtn'
 import LoginBtn from './loginBtn'
-import { useSession } from 'next-auth/react'
+import { use, useContext } from 'react'
+import { AuthContext } from '@/Context/AuthContext'
 
 // import { useScrollDirection } from './useScrollDirection'
 
 export default function Navbar() {
   //   const direction = useScrollDirection()
 
-  // const user = false
+  // const user = true
 
   // const { data: session } = useSession()
-  const session = true
+  // const session = true
+
+  const { user, logOut } = useContext(AuthContext)
 
   const links = (
     <>
@@ -24,7 +27,7 @@ export default function Navbar() {
         <Link href={'/addProduct'}>Add Product</Link>
       </li>
 
-      {session && (
+      {user && (
         <>
           <li>
             <Link href={'/manageProducts'}>Manage Products</Link>
@@ -37,6 +40,10 @@ export default function Navbar() {
       </li>
     </>
   )
+
+  const handleSignOut = () => {
+    logOut()
+  }
 
   return (
     <div className={`navbar bg-base-100 shadow sticky top-0 z-50`}>
@@ -66,7 +73,9 @@ export default function Navbar() {
             {links}
           </ul>
         </div>
-        <a className="btn btn-ghost text-xl">AKM Store</a>
+        <Link href={'/'} className="btn btn-ghost text-xl">
+          AKM Store
+        </Link>
       </div>
       <div className="navbar-center hidden lg:flex">
         <ul className="menu menu-horizontal px-1">{links}</ul>
@@ -75,8 +84,12 @@ export default function Navbar() {
         {/* {user && (
             <img className="w-10 h-10 object-cover mr-2 rounded-full" src={user?.photoURL} />
           )} */}
-        {session ? (
-          <button className="btn text-[.8rem] md:text-[1rem] btn-sm md:btn-md rounded-lg mr-2 md:mr-3">
+
+        {user ? (
+          <button
+            onClick={handleSignOut}
+            className="btn text-[.8rem] md:text-[1rem] btn-sm md:btn-md rounded-lg mr-2 md:mr-3"
+          >
             Sign Out
           </button>
         ) : (
@@ -86,8 +99,6 @@ export default function Navbar() {
           >
             Sign In
           </Link>
-
-          // <LoginBtn></LoginBtn>
         )}
       </div>
     </div>

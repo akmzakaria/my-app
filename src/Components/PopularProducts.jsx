@@ -1,9 +1,18 @@
-import React from 'react'
+'use client'
+import React, { useEffect, useState } from 'react'
 
-export default async function PopularProducts() {
-  const res = await fetch('http://localhost:3000/6data.json')
-  const data = await res.json()
-  console.log(data)
+export default function PopularProducts() {
+  // const res = await fetch('http://localhost:3000/6data.json')
+  // const data = await res.json()
+  // console.log(data)
+
+  const [data, setData] = useState([])
+
+  useEffect(() => {
+    fetch('/6data.json')
+      .then((res) => res.json())
+      .then(setData)
+  }, [])
 
   return (
     <div className="mb-5">
