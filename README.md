@@ -5,7 +5,7 @@ The UI includes a fully responsive banner carousel, icon-based navigation, and b
 
 #🌍 Live Demo
 
-🔗 Live URL: https://akm-store.vercel.app/
+🔗 Live URL: https://akmstore.vercel.app
 
 # 🚀 Tech Stack Used
 
